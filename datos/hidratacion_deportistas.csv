@@ -1,0 +1,13 @@
+Atleta_ID,Litros_Agua_Dia,Sudoracion_ml_Hora,Entrenamiento
+HID-001,4.2,1200,Intenso Calor
+HID-002,4.5,1350,Triatlón
+HID-003,4.0,1150,Maratón
+HID-004,4.8,1400,Intenso Calor
+HID-005,1.2,300,Yoga
+HID-006,1.5,350,Caminata
+HID-007,1.0,280,Estiramiento
+HID-008,1.4,320,Yoga
+HID-009,2.5,700,Gimnasio
+HID-010,2.8,750,Tenis
+HID-011,2.4,680,Natación
+HID-012,2.7,720,Gimnasio
